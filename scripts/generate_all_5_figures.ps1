@@ -79,7 +79,7 @@ public static class DualRiskFigures {
             g.DrawString("聚焦两类本土证据支撑的核心风险源：① 合法凭证越界与滥用（在职冒用/离职未清权/非人密钥超期）  ② 认证绕过、接口高频刷取与过度批量暴露", fBanSub, new SolidBrush(cSub), new RectangleF(24, 41, 1092, 20), sfC);
 
             // Column 1: Structure
-            DrawHeaderBox(g, new RectangleF(18, 82, 338, 344), 7, cBlue, "一、三维可测度传导基底（第4章）", fColH, cBg, Hex("#BDD3E8"));
+            DrawHeaderBox(g, new RectangleF(18, 82, 338, 344), 7, cBlue, "一、三维可测度传导基底（第3章）", fColH, cBg, Hex("#BDD3E8"));
             string[,] c1Cards = {
                 { "通道暴露维度 (X)", "聚焦三类核心临床接口：I1 查询接口（高频刷取）、\nI2 批传通道（过度批量输出）、I3 运维接口（表级导出）；\n量化基准/观测频次、单次记录数、敏感权重与偏离弹性。" },
                 { "授权冗余维度 (Y)", "度量实授权限超出业务最小必要权限占比 (G) 与\n自然人账号/API密钥/令牌超期有效占比 (L)；\n刻画打包赋权、账号共用与离职未回收留存敞口。" },
@@ -93,7 +93,7 @@ public static class DualRiskFigures {
             }
 
             // Column 2: 3 Mechanisms
-            DrawHeaderBox(g, new RectangleF(398, 82, 344, 344), 7, cCrim, "二、三重递进传导机制（第5.1–5.3节）", fColH, Hex("#FFFBFB"), Hex("#E6C3C8"));
+            DrawHeaderBox(g, new RectangleF(398, 82, 344, 344), 7, cCrim, "二、三重递进传导机制（第4.1–4.3节）", fColH, Hex("#FFFBFB"), Hex("#E6C3C8"));
             string[,] c2Cards = {
                 { "1", "“通道即路径”：异常调用的结构通道", "接口全天候开放支撑诊疗与结算，无需攻破边界；\n外挂过认证高频刷取（I1）与大带宽整包批传（I2）\n混入合规流量形成“日常伪装”（忻州案、鄂尔多斯案）。" },
                 { "2", "“授权即通行”：凭证滥用的制度条件", "凭合法凭证直接通过访问校验实现“持证越界”，\n涵盖驻场冒用高权账号（巴东案）与离职未清权\n（杞县案）；纸面合同完备却难阻31个月越界导出。" },
@@ -109,7 +109,7 @@ public static class DualRiskFigures {
             }
 
             // Column 3: Conditional Agile Governance
-            DrawHeaderBox(g, new RectangleF(784, 82, 338, 344), 7, cTeal, "三、条件性敏捷分步治理（第5.4–5.5节）", fColH, Hex("#F7FCFB"), Hex("#BBDCD7"));
+            DrawHeaderBox(g, new RectangleF(784, 82, 338, 344), 7, cTeal, "三、条件性敏捷分步治理（第4.4–4.5节）", fColH, Hex("#F7FCFB"), Hex("#BBDCD7"));
             string[,] c3Cards = {
                 { "分步决策：复核排序与措施选择分离", "先依881组扰动稳健的综合排序（I3>I2>I1）锁定\n优先复核对象；再按分项缺口与临界比例 q*=51.22%\n独立选定整改维度，避免直接累加单项降分高估收益。" },
                 { "三道阻断闸门与可逆调节（G1–G3）", "G1：I1弹性限流与I2必要字段核验（防合批掩盖）；\nG2：清零共享账号、离职即销与月度有界清权(δ≥0.15)；\nG3：跨组织工单日志关联与I3会话表级导出熔断。" },
